@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>中国灭绝植物生态地图</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>中国灭绝植物生态地图</h1>
+    
+    <!-- 主布局：左右分栏 -->
+    <div class="main-layout">
+      <!-- 左侧：地图 + 文案 -->
+      <div class="map-section">
+        <div id="china-map"></div>
+        <div class="map-footer">
+          <p class="stat-text">
+            据权威统计，中国境内已有<strong>12种植物</strong>被确认灭绝，
+            <br>它们曾生长于广东、广西、海南、四川与云南的山野林间。
+          </p>
+          <p class="guide-text">
+            将鼠标轻置于地图之上，
+            <br>开启一场穿越时空的植物记忆之旅。
+          </p>
+        </div>
+      </div>
+
+      <!-- 右侧：图片轮播 -->
+      <div class="gallery-section">
+        <img id="current-image" src="" alt="灭绝植物" />
+        <div id="no-data">暂无灭绝植物数据</div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

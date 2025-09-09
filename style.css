@@ -1,0 +1,124 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #0f1626;
+  color: #e0e0e0;
+  font-family: 'Segoe UI', 'PingFang SC', sans-serif;
+  min-height: 100vh;
+}
+
+.container {
+  text-align: center;
+  padding: 20px;
+}
+
+h1 {
+  font-size: 2.2em;
+  margin-bottom: 20px;
+  color: #00e5ff;
+  text-shadow: 0 0 10px rgba(0, 229, 255, 0.5),
+               0 0 20px rgba(0, 229, 255, 0.2);
+}
+
+/* 主布局：左右分栏 */
+.main-layout {
+  display: flex;
+  width: 95vw;
+  height: 80vh;
+  margin: 0 auto;
+  border: 1px solid #2a4a6a;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 0 20px rgba(0, 229, 255, 0.1);
+}
+
+/* 左侧地图区域 */
+.map-section {
+  flex: 6;
+  background: #1a2a40;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+/* 地图容器：强制占满剩余空间 */
+#china-map {
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  overflow: hidden;
+}
+
+#china-map svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  transform: scale(1) !important;
+  transform-origin: 0 0;
+}
+
+/* 底部文案 */
+.map-footer {
+  padding: 15px;
+  color: #a0cfff;
+  font-size: 14px;
+  line-height: 1.8;
+  text-align: center;
+  background: rgba(10, 20, 30, 0.6);
+  border-top: 1px solid #2a4a6a;
+  font-family: 'Georgia', '楷体', serif;
+}
+
+.map-footer .stat-text {
+  color: #e0e0e0;
+  font-size: 15px;
+  margin-bottom: 8px;
+}
+
+.map-footer .stat-text strong {
+  color: #ff6b6b;
+  font-weight: 500;
+}
+
+.map-footer .guide-text {
+  color: #88ccff;
+  font-style: italic;
+  font-size: 15px;
+}
+
+/* 右侧图片展示区 */
+.gallery-section {
+  flex: 4;
+  background: rgba(15, 22, 38, 0.9);
+  border-left: 1px solid #00e5ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+/* 主图样式：完整显示，不裁剪 */
+#current-image {
+  max-width: 90%;
+  max-height: 90%;
+  object-fit: contain;
+  border: 2px solid #00e5ff;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0, 229, 255, 0.5);
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+#current-image.show {
+  opacity: 1;
+}
+
+#no-data {
+  color: #888;
+  font-size: 16px;
+  display: none;
+}
